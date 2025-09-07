@@ -1,0 +1,5 @@
+{
+  "name": "AI Insurance Advisor",
+  "description": "An AI-powered assistant to help superannuation members make informed insurance decisions. It provides personalized recommendations based on user profiles, simulated market data, and predictive analytics, complete with explanations and data visualizations.",
+  "requestFramePermissions": []
+}
